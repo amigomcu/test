@@ -1,0 +1,10 @@
+:project:
+  :build_root: build
+
+:paths:
+  :source:
+    - src
+  :include:
+    - src
+  :test:
+    - test

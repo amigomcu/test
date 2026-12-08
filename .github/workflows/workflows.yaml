@@ -35,3 +35,14 @@ jobs:
             < "$RUNNER_TEMP/cpp-files" || status=1
 
           exit "$status"
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install Ceedling
+        run: gem install ceedling --version 1.1.0 --no-document
+
+      - name: Run embedded C unit tests
+        run: ceedling test:all
